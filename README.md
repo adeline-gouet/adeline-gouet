@@ -8,6 +8,7 @@ Après plusieurs années en laboratoire accrédité, où la rigueur, la traçabi
 ### Compétences
 
 - **Développement Python** : traitement de données (Pandas, NumPy), applications web avec Flask, tests avec pytest
+- **Développement web** : React, TypeScript, NestJS, API REST, PostgreSQL avec Prisma
 - **Déploiement** : conteneurisation Docker, scripts Shell et PowerShell, environnements Linux et Windows
 - **Programmation système et réseau** : C et C++ (projets École 42)
 - **Qualité** : tests, validation, suivi des anomalies, Git, CI/CD, Jira
@@ -17,6 +18,7 @@ Après plusieurs années en laboratoire accrédité, où la rigueur, la traçabi
 | Projet | Description |
 |---|---|
 | [Python-for-Data-Science](https://github.com/adeline-gouet/Python-for-Data-Science) | Modules Python : NumPy, Pandas, Matplotlib, POO, Data-Oriented Design |
+| [ft_transcendence](https://github.com/adeline-gouet/ft_transcendence) | Application web fullstack temps réel (projet en équipe) : Pong multijoueur, chat, authentification OAuth. React, TypeScript, NestJS, PostgreSQL, Prisma, Docker |
 | [ft_IRC](https://github.com/adeline-gouet/ft_IRC) | Serveur IRC en C++98 : sockets TCP, multi-clients avec select(), canaux |
 | [minishell](https://github.com/adeline-gouet/minishell) | Shell Unix en C : parsing, pipes, redirections, signaux |
 | [CPP](https://github.com/adeline-gouet/CPP) | Modules C++ : programmation orientée objet, templates, STL |
@@ -28,4 +30,4 @@ Après plusieurs années en laboratoire accrédité, où la rigueur, la traçabi
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/adeline-gouet/)
+[LinkedIn](https://www.linkedin.com/in/adeline-gouet/) · adeline.gouet@gmail.com
